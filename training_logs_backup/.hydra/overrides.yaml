@@ -1,0 +1,6 @@
+- +experiment=qm9_no_h
+- train.n_epochs=50
+- train.batch_size=64
+- train.save_model=True
+- general.wandb=disabled
+- general.gpus=1
